@@ -1,6 +1,7 @@
 import { Text } from '@react-navigation/elements';
 import { StaticScreenProps } from '@react-navigation/native';
 import { StyleSheet, View } from 'react-native';
+import { BigScrollView } from '../components/BigScrollView';
 
 type Props = StaticScreenProps<{
   user: string;
@@ -10,6 +11,7 @@ export function Profile({ route }: Props) {
   return (
     <View style={styles.container}>
       <Text>{route.params.user}'s Profile</Text>
+      <BigScrollView size={200} color="#003300" />
     </View>
   );
 }
